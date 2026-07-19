@@ -1,0 +1,7 @@
+numpy
+matplotlib
+onnx
+onnxruntime
+pandas
+Pillow
+torch

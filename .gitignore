@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+.ipynb_checkpoints/
+
+outputs/*
+!outputs/.gitkeep
+
+*.onnx
+model/*.pth
+model/*.pt
+
+.DS_Store
+Thumbs.db
